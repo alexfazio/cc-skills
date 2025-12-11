@@ -1,0 +1,43 @@
+{
+  "name": "cc-skills",
+  "owner": {
+    "name": "Alex Fazio",
+    "email": "alex@alexfazio.dev"
+  },
+  "metadata": {
+    "description": "Custom skills for Claude Code by Alex Fazio",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "dev-tools",
+      "description": "Development environment configuration skills for AeroSpace, WezTerm, and vim-ai",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/aerospace-config",
+        "./skills/wezterm-config",
+        "./skills/vim-ai-config"
+      ]
+    },
+    {
+      "name": "creative-tools",
+      "description": "Creative and content skills for algorithmic art and technical writing",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/algorithmic-art",
+        "./skills/article-writer"
+      ]
+    },
+    {
+      "name": "skill-creator",
+      "description": "Meta-skill for creating new Claude Code skills",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/skill-creator"
+      ]
+    }
+  ]
+}
