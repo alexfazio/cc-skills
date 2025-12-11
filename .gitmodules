@@ -1,0 +1,3 @@
+[submodule "skills/cc-trace"]
+	path = skills/cc-trace
+	url = https://github.com/alexfazio/cc-trace.git
