@@ -1,3 +1,6 @@
 [submodule "skills/cc-trace"]
 	path = skills/cc-trace
 	url = https://github.com/alexfazio/cc-trace.git
+[submodule "skills/artificial-analysis-compare"]
+	path = skills/artificial-analysis-compare
+	url = https://github.com/alexfazio/artificial-analysis-compare.git
